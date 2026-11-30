@@ -2,7 +2,7 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://static.cloudflareinsights.com https://pagead2.googlesyndication.com https://tpc.googlesyndication.com https://*.adtrafficquality.google https://fundingchoicesmessages.google.com https://www.googletagservices.com https://adservice.google.com https://partner.googleadservices.com 'sha256-oZgrvrBZXDrc/zQC0eo4FtexABt/84tKqIXJ8DD4uD8=' 'sha256-6D5lS/udfd5+dW49tKvJkjr+RMNR+P8ax1JvAoQL/9Q=' 'sha256-W5TWZ+yfZ2E9he1HtlgNbDpQW/akOmC1jgNeGRygNuk='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https:; frame-src https://*.googlesyndication.com https://*.doubleclick.net https://*.google.com https://*.googleadservices.com https://*.adtrafficquality.google; connect-src 'self' https://*.googlesyndication.com https://*.doubleclick.net https://*.google.com https://*.googleadservices.com https://*.adtrafficquality.google https://cloudflareinsights.com; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://static.cloudflareinsights.com https://pagead2.googlesyndication.com https://tpc.googlesyndication.com https://*.adtrafficquality.google https://fundingchoicesmessages.google.com https://www.googletagservices.com https://adservice.google.com https://partner.googleadservices.com 'sha256-oZgrvrBZXDrc/zQC0eo4FtexABt/84tKqIXJ8DD4uD8=' 'sha256-kw+p/vBFd8Kpe7Mm7AjyCc3iOYH2cxBC/05CcPS3Ilk=' 'sha256-W5TWZ+yfZ2E9he1HtlgNbDpQW/akOmC1jgNeGRygNuk='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https:; frame-src https://*.googlesyndication.com https://*.doubleclick.net https://*.google.com https://*.googleadservices.com https://*.adtrafficquality.google; connect-src 'self' https://*.googlesyndication.com https://*.doubleclick.net https://*.google.com https://*.googleadservices.com https://*.adtrafficquality.google https://cloudflareinsights.com; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
 <meta name="google-adsense-account" content="ca-pub-2775992173856676">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2775992173856676" crossorigin="anonymous"></script>
 <meta name="referrer" content="strict-origin-when-cross-origin">
@@ -709,6 +709,10 @@ footer p{max-width:72ch}
 .ab-vals b{color:#7A5B0C}.ab-vals span{font-size:.92rem;color:#4A4F57;line-height:1.75}
 .ab-note{margin-top:30px;line-height:1.9}
 .pv{max-width:820px;background:#fff;border:1px solid var(--line);border-radius:24px;padding:clamp(20px,4vw,40px);line-height:1.95;color:#3B4651}.pv h1{font-family:"Reem Kufi","Alexandria",sans-serif;font-size:2rem;color:var(--ink,#102A50);margin-bottom:4px}.pv h2{font-size:1.15rem;margin:22px 0 6px;color:var(--ink,#102A50)}.pv ul{padding-inline-start:22px;display:grid;gap:6px}.pv a{color:var(--blue-hi);text-decoration:underline}.pv-date{font-size:.9rem;color:#6B7785}
+.share-row{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:10px}
+.share-row a{display:flex;align-items:center;justify-content:center;min-height:40px;border-radius:999px;color:#fff;font-weight:700;font-size:.9rem;text-decoration:none}
+.share-row a:hover{filter:brightness(1.08)}
+.sh-wa{background:#1FA855}.sh-tg{background:#1E88C7}.sh-x{background:#14171A}
 .ad-slot{display:none;margin:28px auto 8px;max-width:970px;text-align:center}
 .ad-slot[data-done]{display:block}
 .ad-slot:has(ins[data-ad-status="unfilled"]){display:none}
@@ -2259,6 +2263,7 @@ function renderDetail(s){
       <div class="d-card glass"><a class="btn btn-blue" href="${s.url}" target="_blank" rel="noopener noreferrer">قدّم من الموقع الرسمي</a>
         <button class="btn btn-ghost" type="button" id="dSave" aria-pressed="${saved.has(s.id)}" style="width:100%;margin-top:10px">${saved.has(s.id)?'محفوظة في مختاراتك':'احفظها في مختاراتك'}</button>
         <button class="btn btn-ghost" type="button" id="dCopy" style="width:100%;margin-top:10px">انسخ رابط المنحة</button>
+        ${shareRow(s.n+'، '+(s.full?'تمويل كامل':'تمويل جزئي')+' في '+s.c+'. الشروط وطريقة التقديم:','https://bosalaminah.pages.dev/s/'+s.id)}
         <p class="d-note">التقديم مجاني عبر الموقع الرسمي، فلا تدفع لأي وسيط. <a href="https://bosalaminah.pages.dev/s/${s.id}" target="_blank" rel="noopener">صفحة المنحة الدائمة</a></p></div>
       <div class="d-card glass"><h2 style="font-size:1.05rem">منح مشابهة</h2><div class="sim">${similar(s).map(x=>`<a href="#m-${x.id}"><b>${x.n}</b><span>${x.c}، ${x.full?'تمويل كامل':'تمويل جزئي'}</span></a>`).join('')||'<span class="meta">لا توجد منح مشابهة في الدليل.</span>'}</div></div>
     </aside>
@@ -2698,6 +2703,10 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-he]');if(!
 /* ---------- page router ---------- */
 const PAGE_TITLES={home:'بوصلة مِنح | منح دراسية ممولة وفرص عمل للطلاب العرب',about:'عن الموقع · بوصلة مِنح',privacy:'سياسة الخصوصية · بوصلة مِنح',articles:'مقالات ونصائح · بوصلة مِنح',quiz:'اختبار التخصص المناسب · بوصلة مِنح',scholarships:'دليل المنح · بوصلة مِنح',jobs:'الوظائف والتدريب · بوصلة مِنح',match:'مطابقة المنح · بوصلة مِنح',masterclass:'ركن الخبراء · بوصلة مِنح',saved:'مختاراتي · بوصلة مِنح'};
 const ALIAS={featured:['home','#featured'],foryou:['saved',null],'':['home',null]};
+function shareRow(t,u){
+  const e=encodeURIComponent,tu=e(t+' '+u);
+  return `<div class="share-row" aria-label="شارك"><a class="sh-wa" href="https://wa.me/?text=${tu}" target="_blank" rel="noopener noreferrer">واتساب</a><a class="sh-tg" href="https://t.me/share/url?url=${e(u)}&amp;text=${e(t)}" target="_blank" rel="noopener noreferrer">تيليجرام</a><a class="sh-x" href="https://twitter.com/intent/tweet?text=${e(t)}&amp;url=${e(u)}" target="_blank" rel="noopener noreferrer">إكس</a></div>`;
+}
 function fillAds(){
   const m=document.querySelector('meta[name="google-adsense-account"]');if(!m)return;
   document.querySelectorAll('.ad-slot[data-ad]:not([data-done])').forEach(el=>{

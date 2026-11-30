@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://bosalaminah.pages.dev/sitemap.xml
+Sitemap: https://bosalaminah.pages.dev/sitemap-pages.xml
