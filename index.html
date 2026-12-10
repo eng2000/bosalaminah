@@ -2,7 +2,7 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://static.cloudflareinsights.com https://pagead2.googlesyndication.com https://tpc.googlesyndication.com https://*.adtrafficquality.google https://fundingchoicesmessages.google.com https://www.googletagservices.com https://adservice.google.com https://partner.googleadservices.com 'sha256-oZgrvrBZXDrc/zQC0eo4FtexABt/84tKqIXJ8DD4uD8=' 'sha256-Os5pYtZjfsY8fhbxTwGRvtRIRQsKuuddAa3wrL/SHko=' 'sha256-W5TWZ+yfZ2E9he1HtlgNbDpQW/akOmC1jgNeGRygNuk='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https:; frame-src https://*.googlesyndication.com https://*.doubleclick.net https://*.google.com https://*.googleadservices.com https://*.adtrafficquality.google; connect-src 'self' https://*.googlesyndication.com https://*.doubleclick.net https://*.google.com https://*.googleadservices.com https://*.adtrafficquality.google https://cloudflareinsights.com; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://static.cloudflareinsights.com https://pagead2.googlesyndication.com https://tpc.googlesyndication.com https://*.adtrafficquality.google https://fundingchoicesmessages.google.com https://www.googletagservices.com https://adservice.google.com https://partner.googleadservices.com 'sha256-oZgrvrBZXDrc/zQC0eo4FtexABt/84tKqIXJ8DD4uD8=' 'sha256-fFwbgryJss/0ijaAZZ5zbOaFvbUjBxfkR/DT1ebyh9Q=' 'sha256-W5TWZ+yfZ2E9he1HtlgNbDpQW/akOmC1jgNeGRygNuk='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https:; frame-src https://*.googlesyndication.com https://*.doubleclick.net https://*.google.com https://*.googleadservices.com https://*.adtrafficquality.google; connect-src 'self' https://*.googlesyndication.com https://*.doubleclick.net https://*.google.com https://*.googleadservices.com https://*.adtrafficquality.google https://cloudflareinsights.com; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
 <meta name="google-adsense-account" content="ca-pub-2775992173856676">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2775992173856676" crossorigin="anonymous"></script>
 <meta name="referrer" content="strict-origin-when-cross-origin">
@@ -719,6 +719,8 @@ footer p{max-width:72ch}
 .ft-tg:hover{background:#2AABEE}
 .tg-mini{display:flex;align-items:center;justify-content:center;gap:8px;margin-top:10px;color:#1E88C7;font-weight:700;font-size:.9rem;text-decoration:none}
 .tg-mini:hover{text-decoration:underline}
+.d-more{margin-top:10px;line-height:1.95}
+.d-ver{margin-top:10px;font-size:.85rem;font-weight:700;color:#1A827C}
 .share-row{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:10px}
 .share-row a{display:flex;align-items:center;justify-content:center;min-height:40px;border-radius:999px;color:#fff;font-weight:700;font-size:.9rem;text-decoration:none}
 .share-row a:hover{filter:brightness(1.08)}
@@ -1348,34 +1350,34 @@ const NOW=new Date().getMonth()+1, NEXT=NOW%12+1, ALL=[1,2,3,4,5,6,7,8,9,10,11,1
 const AFRICA=['EG','SD','TN','DZ','MA','LY','MR','SO','DJ','KM'];
 // mo: أشهر التقديم المعتادة (null = يختلف). eng: 'req' شهادة إنجليزية مطلوبة غالباً. exp: سنوات خبرة. fields: null = كل التخصصات
 const S=[
-{id:'chevening',n:'منحة تشيفننغ',org:'Chevening Scholarships',c:'المملكة المتحدة',r:'europe',lv:['m'],full:1,mo:[8,9,10,11],win:'أغسطس – نوفمبر',exp:2,eng:'req',note:'ماجستير لسنة واحدة في أي جامعة بريطانية، لمن لديهم سنتا خبرة عمل ورؤية قيادية.',url:'https://www.chevening.org'},
+{id:'chevening',n:'منحة تشيفننغ',org:'Chevening Scholarships',c:'المملكة المتحدة',r:'europe',lv:['m'],full:1,mo:[8, 9, 10],win:'أغسطس – بداية أكتوبر (أُغلقت دورة 2027/2028 في 6 أكتوبر 2026)',exp:2,eng:'req',note:'ماجستير لسنة واحدة في أي جامعة بريطانية، لمن لديهم سنتا خبرة عمل ورؤية قيادية.',url:'https://www.chevening.org',d:'منحة الحكومة البريطانية لماجستير لمدة سنة في أي جامعة بريطانية، وتغطي الرسوم والراتب والسفر. تشترط خبرة عمل سنتين على الأقل (2800 ساعة) والعودة لبلدك سنتين بعد الدراسة، وتحتاج ثلاثة عروض قبول جامعية. التقديم لدورة 2027/2028 أُغلق في 6 أكتوبر 2026، وتعلن النتائج في يونيو 2027، والدورة القادمة تفتح عادةً في أغسطس.',v:'ديسمبر 2026'},
 {id:'fulbright',n:'برنامج فولبرايت للطلاب الأجانب',org:'Fulbright Foreign Student Program',c:'الولايات المتحدة',r:'america',lv:['m','d'],full:1,mo:null,win:'يختلف حسب بلدك',exp:0,eng:'req',note:'دراسات عليا في الجامعات الأمريكية. التقديم عبر لجنة فولبرايت أو السفارة الأمريكية في بلدك.',url:'https://foreign.fulbrightonline.org'},
 {id:'daad',n:'منح DAAD للدراسات العليا التنموية',org:'DAAD EPOS',c:'ألمانيا',r:'europe',lv:['m'],full:1,mo:[8,9,10],win:'أغسطس – أكتوبر حسب البرنامج',exp:2,eng:'req',note:'برامج ماجستير مرتبطة بالتنمية للمهنيين من الدول النامية، مع سنتَي خبرة على الأقل.',url:'https://www.daad.de/en/'},
 {id:'erasmus',n:'إيراسموس موندوس للماجستير المشترك',org:'Erasmus Mundus Joint Masters',c:'الاتحاد الأوروبي',r:'europe',lv:['m'],full:1,mo:[10,11,12,1],win:'أكتوبر – يناير حسب البرنامج',exp:0,eng:'req',note:'ماجستير تدرسه في بلدين أوروبيين أو أكثر، مع راتب شهري ورسوم وسفر.',url:'https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en'},
-{id:'turkiye',n:'منح تركيا',org:'Türkiye Bursları',c:'تركيا',r:'europe',lv:['b','m','d'],full:1,mo:[1,2],win:'يناير – فبراير',exp:0,eng:'no',note:'لكل المراحل، مع سنة تحضيرية للغة التركية وسكن وراتب شهري وتذكرة سفر.',url:'https://www.turkiyeburslari.gov.tr'},
+{id:'turkiye',n:'منح تركيا',org:'Türkiye Bursları',c:'تركيا',r:'europe',lv:['b','m','d'],full:1,mo:[1, 2],win:'10 يناير – 20 فبراير غالباً',exp:0,eng:'no',note:'لكل المراحل، مع سنة تحضيرية للغة التركية وسكن وراتب شهري وتذكرة سفر.',url:'https://www.turkiyeburslari.gov.tr',d:'منحة الحكومة التركية الكاملة للبكالوريوس والماجستير والدكتوراه: رسوم وسكن وراتب شهري وتأمين صحي وتذكرة سفر وسنة لغة تركية. التقديم أونلاين على بوابة المنحة، وموعدها الثابت كل سنة من 10 يناير إلى 20 فبراير، فجهّز ملفك من الحين.',v:'ديسمبر 2026'},
 {id:'mext',n:'منحة الحكومة اليابانية',org:'MEXT Scholarship',c:'اليابان',r:'asia',lv:['b','m','d'],full:1,mo:[4,5],win:'أبريل – مايو عبر السفارة',exp:0,eng:'no',note:'التقديم عبر سفارة اليابان في بلدك، وتشمل دراسة اللغة اليابانية قبل البدء.',url:'https://www.studyinjapan.go.jp/en/'},
-{id:'csc',n:'منحة الحكومة الصينية',org:'Chinese Government Scholarship',c:'الصين',r:'asia',lv:['b','m','d'],full:1,mo:[12,1,2,3,4],win:'ديسمبر – أبريل',exp:0,eng:'no',note:'لكل المراحل في مئات الجامعات الصينية، ببرامج بالصينية أو الإنجليزية.',url:'https://www.campuschina.org'},
-{id:'gks',n:'منحة كوريا العالمية',org:'Global Korea Scholarship',c:'كوريا الجنوبية',r:'asia',lv:['b','m','d'],full:1,mo:[2,3,9,10],win:'عليا: فبراير – مارس، بكالوريوس: سبتمبر – أكتوبر',exp:0,eng:'no',note:'تشمل سنة لغة كورية ورسوماً وراتباً شهرياً وتذكرة سفر.',url:'https://www.studyinkorea.go.kr'},
-{id:'hungary',n:'منحة ستايبنديوم هنغاريكوم',org:'Stipendium Hungaricum',c:'المجر',r:'europe',lv:['b','m','d'],full:1,mo:[11,12,1],win:'نوفمبر – يناير',exp:0,eng:'req',note:'رسوم وراتب شهري وسكن وتأمين صحي. التقديم عبر الجهة الشريكة في بلدك إن كان ضمن الدول المشمولة.',url:'https://stipendiumhungaricum.hu'},
-{id:'gates',n:'منحة غيتس كامبريدج',org:'Gates Cambridge',c:'المملكة المتحدة',r:'europe',lv:['m','d'],full:1,mo:[9,10,11,12,1],win:'سبتمبر – يناير حسب التخصص',exp:0,eng:'req',note:'دراسات عليا في جامعة كامبريدج للمتفوقين ذوي الالتزام بخدمة مجتمعاتهم.',url:'https://www.gatescambridge.org'},
+{id:'csc',n:'منحة الحكومة الصينية',org:'Chinese Government Scholarship',c:'الصين',r:'asia',lv:['b','m','d'],full:1,mo:[12, 1, 2, 3, 4],win:'ديسمبر – أبريل (كل جامعة وسفارة لها موعدها)',exp:0,eng:'no',note:'لكل المراحل في مئات الجامعات الصينية، ببرامج بالصينية أو الإنجليزية.',url:'https://www.campuschina.org',d:'منحة الحكومة الصينية الكاملة لكل المراحل. النوع A عبر السفارة الصينية في بلدك، والنوع B عبر الجامعة مباشرة. كل جامعة تحدد موعدها، وبعضها على دفعات (مثلاً جامعة الشمال الغربي للعلوم التطبيقية: الدفعة الأولى حتى 31 ديسمبر 2026 والثانية حتى 28 فبراير 2027). قدّم مبكراً.',v:'ديسمبر 2026'},
+{id:'gks',n:'منحة كوريا العالمية',org:'Global Korea Scholarship',c:'كوريا الجنوبية',r:'asia',lv:['b','m','d'],full:1,mo:[2, 3, 9, 10],win:'عليا: فبراير – مارس، بكالوريوس: سبتمبر (15 – 30 سبتمبر 2026 عبر السفارة)',exp:0,eng:'no',note:'تشمل سنة لغة كورية ورسوماً وراتباً شهرياً وتذكرة سفر.',url:'https://www.studyinkorea.go.kr',d:'منحة الحكومة الكورية الكاملة مع سنة لغة كورية. للبكالوريوس كان التقديم عبر السفارة من 15 إلى 30 سبتمبر 2026، وللدراسات العليا يفتح عادةً في فبراير – مارس. شهادة الآيلتس أو TOPIK تضيف نقاطاً لكنها ليست شرطاً.',v:'ديسمبر 2026'},
+{id:'hungary',n:'منحة ستايبنديوم هنغاريكوم',org:'Stipendium Hungaricum',c:'المجر',r:'europe',lv:['b','m','d'],full:1,mo:[11, 12, 1],win:'منتصف نوفمبر – 15 يناير غالباً',exp:0,eng:'req',note:'رسوم وراتب شهري وسكن وتأمين صحي. التقديم عبر الجهة الشريكة في بلدك إن كان ضمن الدول المشمولة.',url:'https://stipendiumhungaricum.hu',d:'منحة الحكومة المجرية: رسوم وراتب شهري وسكن وتأمين صحي، لمئات البرامج بالإنجليزية. التقديم أونلاين ثم ترشيح من الجهة الشريكة في بلدك (في العراق وزارة التعليم العالي). في الدورة الماضية كان آخر موعد 15 يناير، ومتوقع نفس الموعد في يناير 2027.',v:'ديسمبر 2026'},
+{id:'gates',n:'منحة غيتس كامبريدج',org:'Gates Cambridge',c:'المملكة المتحدة',r:'europe',lv:['m','d'],full:1,mo:[9, 10, 11, 12, 1],win:'حتى 8 ديسمبر 2026 أو 6 يناير 2027 حسب التخصص',exp:0,eng:'req',note:'دراسات عليا في جامعة كامبريدج للمتفوقين ذوي الالتزام بخدمة مجتمعاتهم.',url:'https://www.gatescambridge.org',d:'منحة كاملة لدراسة الماجستير أو الدكتوراه في جامعة كامبريدج لغير البريطانيين. لا يوجد طلب منفصل: تقدّم على المنحة داخل طلب القبول في الجامعة. لدفعة 2027/2028 آخر موعد إما 8 ديسمبر 2026 (انتهى) أو 6 يناير 2027 حسب تخصصك، فراجع صفحة برنامجك.',v:'ديسمبر 2026'},
 {id:'rhodes',n:'منحة رودس',org:'Rhodes Scholarship',c:'المملكة المتحدة',r:'europe',lv:['m','d'],full:1,mo:[6,7,8,9,10],win:'يونيو – أكتوبر حسب الدائرة',exp:0,eng:'req',note:'دراسات عليا في أكسفورد. توجد دوائر خاصة ببلدان عربية ودائرة عالمية، مع حد أعلى للعمر.',url:'https://www.rhodeshouse.ox.ac.uk'},
 {id:'si',n:'منح المعهد السويدي للمهنيين',org:'SI Scholarship for Global Professionals',c:'السويد',r:'europe',lv:['m'],full:1,mo:[2],win:'فبراير',exp:2,eng:'req',note:'ماجستير في السويد لأصحاب الخبرة العملية والقيادية. قائمة الدول المؤهلة تتغير سنوياً.',url:'https://si.se/en/apply/scholarships/'},
-{id:'eiffel',n:'منحة إيفل للتميز',org:'Eiffel Excellence Scholarship',c:'فرنسا',r:'europe',lv:['m','d'],full:0,mo:[10,11,12,1],win:'أكتوبر – يناير عبر الجامعة الفرنسية',exp:0,eng:'req',note:'راتب شهري وسفر وتأمين. الجامعة الفرنسية هي التي ترشحك، فابدأ بمراسلتها مبكراً.',url:'https://www.campusfrance.org'},
+{id:'eiffel',n:'منحة إيفل للتميز',org:'Eiffel Excellence Scholarship',c:'فرنسا',r:'europe',lv:['m','d'],full:0,mo:[10, 11],win:'أكتوبر – نوفمبر عبر الجامعة الفرنسية (الموعد الوطني 6 يناير 2027 للجامعات)',exp:0,eng:'req',note:'راتب شهري وسفر وتأمين. الجامعة الفرنسية هي التي ترشحك، فابدأ بمراسلتها مبكراً.',url:'https://www.campusfrance.org',d:'منحة الحكومة الفرنسية للماجستير والدكتوراه، وتغطي الراتب والسفر والتأمين. الطالب لا يقدّم مباشرة: الجامعة الفرنسية التي قبلتك هي من ترشحك. أغلب الجامعات أغلقت ترشيحاتها الداخلية في نوفمبر 2026، والموعد الوطني للجامعات 6 يناير 2027، والنتائج في أبريل 2027.',v:'ديسمبر 2026'},
 {id:'said',n:'منح مؤسسة سعيد',org:'Saïd Foundation Scholarships',c:'المملكة المتحدة',r:'europe',lv:['m'],full:1,mo:[9,10,11],win:'سبتمبر – نوفمبر',exp:0,eng:'req',only:['SY','PS','LB','JO'],onlyTxt:'لمواطني سوريا وفلسطين ولبنان والأردن',note:'ماجستير في بريطانيا لمن يملكون خطة واضحة لخدمة بلدانهم.',url:'https://www.saidfoundation.org'},
 {id:'pearson',n:'منحة ليستر بيرسون الدولية',org:'Lester B. Pearson Scholarship',c:'كندا',r:'america',lv:['b'],full:1,mo:[11,12,1],win:'ترشيح المدرسة: نوفمبر، التقديم: يناير',exp:0,eng:'req',note:'بكالوريوس لأربع سنوات في جامعة تورنتو. مدرستك الثانوية هي التي ترشحك.',url:'https://future.utoronto.ca/pearson'},
 {id:'knight',n:'منحة نايت هينيسي',org:'Knight-Hennessy Scholars',c:'الولايات المتحدة',r:'america',lv:['m','d'],full:1,mo:[6,7,8,9,10],win:'يونيو – أكتوبر',exp:0,eng:'req',note:'دراسات عليا في أي كلية بجامعة ستانفورد، مع برنامج قيادي.',url:'https://knight-hennessy.stanford.edu'},
 {id:'schwarzman',n:'منحة شوارزمان',org:'Schwarzman Scholars',c:'الصين',r:'asia',lv:['m'],full:1,mo:[4,5,6,7,8,9],win:'أبريل – سبتمبر',exp:0,eng:'req',note:'ماجستير لسنة واحدة في الشؤون العالمية بجامعة تسينغهوا، لمن أعمارهم بين 18 و28.',url:'https://www.schwarzmanscholars.org'},
-{id:'swiss',n:'منح التميز للحكومة السويسرية',org:'Swiss Government Excellence Scholarships',c:'سويسرا',r:'europe',lv:['d'],full:1,mo:[9,10,11,12],win:'سبتمبر – ديسمبر حسب بلدك',exp:0,eng:'req',note:'للدكتوراه وأبحاث ما بعد الدكتوراه. التقديم عبر السفارة السويسرية في بلدك.',url:'https://www.sbfi.admin.ch'},
+{id:'swiss',n:'منح التميز للحكومة السويسرية',org:'Swiss Government Excellence Scholarships',c:'سويسرا',r:'europe',lv:['d'],full:1,mo:[9, 10, 11],win:'سبتمبر – نوفمبر حسب بلدك',exp:0,eng:'req',note:'للدكتوراه وأبحاث ما بعد الدكتوراه. التقديم عبر السفارة السويسرية في بلدك.',url:'https://www.sbfi.admin.ch',d:'منح الحكومة السويسرية للباحثين وطلاب الدكتوراه وما بعد الدكتوراه في الجامعات السويسرية، مع راتب شهري. التقديم عبر سفارة سويسرا في بلدك، والموعد يختلف لكل دولة، وأغلب مواعيد دورة 2027/2028 كانت بين أكتوبر ونوفمبر 2026. تابع قائمة الدول التي تُنشر كل أغسطس.',v:'ديسمبر 2026'},
 {id:'jjwbgsp',n:'منحة اليابان والبنك الدولي',org:'JJ/WBGSP',c:'عدة دول',r:'multi',lv:['m'],full:1,mo:[1,2,3,4,5],win:'نافذتان: يناير – فبراير ومارس – مايو',exp:3,eng:'req',fields:['social','business','health'],note:'ماجستير في مجالات التنمية لمواطني الدول النامية ممن لديهم ثلاث سنوات خبرة تنموية.',url:'https://www.worldbank.org/en/programs/scholarships'},
 {id:'isdb',n:'منح البنك الإسلامي للتنمية',org:'IsDB Scholarship Programme',c:'عدة دول',r:'multi',lv:['b','m','d'],full:1,mo:[1,2,3],win:'الربع الأول من السنة غالباً',exp:0,eng:'no',note:'لمواطني الدول الأعضاء في تخصصات مرتبطة بالتنمية، في جامعات شريكة حول العالم.',url:'https://www.isdb.org/scholarships'},
 {id:'mastercard',n:'برنامج علماء مؤسسة ماستركارد',org:'Mastercard Foundation Scholars',c:'عدة دول',r:'multi',lv:['b','m'],full:1,mo:null,win:'يختلف حسب الجامعة الشريكة',exp:0,eng:'req',only:AFRICA,onlyTxt:'لمواطني الدول الأفريقية',note:'للشباب الأفارقة المتفوقين ذوي الظروف المادية الصعبة، عبر جامعات شريكة.',url:'https://mastercardfdn.org'},
-{id:'kaust',n:'زمالة كاوست',org:'KAUST Fellowship',c:'السعودية',r:'arab',lv:['m','d'],full:1,mo:ALL,win:'مفتوح معظم السنة',exp:0,eng:'req',fields:['stem'],note:'كل طالب مقبول يحصل على رسوم كاملة وراتب وسكن. للعلوم والهندسة فقط.',url:'https://admissions.kaust.edu.sa'},
+{id:'kaust',n:'زمالة كاوست',org:'KAUST Fellowship',c:'السعودية',r:'arab',lv:['m','d'],full:1,mo:[9,10,11,12,1],win:'28 سبتمبر 2026 – 3 يناير 2027 (الجولة الثانية لخريف 2027)',exp:0,eng:'req',fields:['stem'],note:'كل طالب مقبول يحصل على رسوم كاملة وراتب وسكن. للعلوم والهندسة فقط.',url:'https://admissions.kaust.edu.sa',d:'زمالة كاملة لكل طالب مقبول في الماجستير والدكتوراه في جامعة الملك عبدالله للعلوم والتقنية: رسوم وراتب وسكن وتأمين. الجولة الثانية لدفعة خريف 2027 فتحت في 28 سبتمبر 2026 وتغلق في 3 يناير 2027، والقرارات في فبراير 2027. للعلوم والهندسة فقط، وتحتاج شهادة لغة إنجليزية.',v:'ديسمبر 2026'},
 {id:'saudi',n:'منح «ادرس في السعودية»',org:'Study in Saudi Arabia',c:'السعودية',r:'arab',lv:['b','m','d'],full:1,mo:null,win:'يختلف حسب الجامعة',exp:0,eng:'no',note:'منصة موحدة للتقديم على منح الجامعات السعودية للطلاب الدوليين.',url:'https://studyinsaudi.moe.gov.sa'},
 {id:'hbku',n:'منح جامعة حمد بن خليفة',org:'HBKU',c:'قطر',r:'arab',lv:['m','d'],full:1,mo:[10,11,12,1,2],win:'أكتوبر – فبراير',exp:0,eng:'req',note:'دراسات عليا في الهندسة والعلوم والقانون والدراسات الإسلامية والصحة والسياسات العامة.',url:'https://www.hbku.edu.qa'},
 {id:'doha',n:'منح معهد الدوحة للدراسات العليا',org:'Doha Institute for Graduate Studies',c:'قطر',r:'arab',lv:['m'],full:1,mo:[10,11,12,1],win:'أكتوبر – يناير',exp:0,eng:'no',fields:['social','business'],note:'ماجستير باللغة العربية في العلوم الاجتماعية والإنسانية والإدارة العامة واقتصاديات التنمية.',url:'https://www.dohainstitute.edu.qa'},
 {id:'khalifa',n:'منح جامعة خليفة للدراسات العليا',org:'Khalifa University',c:'الإمارات',r:'arab',lv:['m','d'],full:1,mo:null,win:'قبل فصلَي الخريف والربيع',exp:0,eng:'req',fields:['stem','health'],note:'منح بحثية للماجستير والدكتوراه في الهندسة والعلوم والطب، مع راتب شهري.',url:'https://www.ku.ac.ae'},
 {id:'tl',n:'برنامج قادة الغد',org:"MEPI Tomorrow's Leaders",c:'لبنان ومصر',r:'arab',lv:['b','m'],full:1,mo:[10,11,12,1],win:'أكتوبر – يناير',exp:0,eng:'req',note:'دراسة في الجامعة الأمريكية في بيروت وجامعات شريكة، لمواطني دول محددة في الشرق الأوسط وشمال أفريقيا.',url:'https://www.aub.edu.lb/'},
-{id:'clarendon',n:'منحة كلارندون',org:'Clarendon Fund, Oxford',c:'المملكة المتحدة',r:'europe',lv:['m','d'],full:1,mo:[9,10,11,12,1],win:'سبتمبر – يناير مع طلب القبول',exp:0,eng:'req',note:'تغطي الرسوم والمعيشة في أكسفورد. لا يوجد طلب منفصل، فكل من يقدّم للقبول قبل الموعد يدخل المنافسة تلقائياً.',url:'https://www.ox.ac.uk/clarendon'},
+{id:'clarendon',n:'منحة كلارندون',org:'Clarendon Fund, Oxford',c:'المملكة المتحدة',r:'europe',lv:['m','d'],full:1,mo:[9, 10, 11, 12, 1],win:'سبتمبر – يناير (8 أو 29 يناير 2027 حسب التخصص)',exp:0,eng:'req',note:'تغطي الرسوم والمعيشة في أكسفورد. لا يوجد طلب منفصل، فكل من يقدّم للقبول قبل الموعد يدخل المنافسة تلقائياً.',url:'https://www.ox.ac.uk/clarendon',d:'أكبر منح جامعة أكسفورد للدراسات العليا، تغطي الرسوم والمعيشة. لا يوجد طلب منفصل: كل من يقدّم على الدراسات العليا قبل موعد يناير يُرشّح تلقائياً. مواعيد دفعة 2027 في يناير 2027 حسب التخصص (8 أو 29 يناير)، فتأكد من موعد برنامجك.',v:'ديسمبر 2026'},
 {id:'weidenfeld',n:'منحة وايدنفيلد هوفمان',org:'Weidenfeld-Hoffmann Scholarships',c:'المملكة المتحدة',r:'europe',lv:['m'],full:1,mo:[9,10,11,12,1],win:'سبتمبر – يناير مع طلب القبول',exp:0,eng:'req',note:'ماجستير في أكسفورد مع برنامج قيادي، لمواطني دول محددة منها دول عربية عديدة.',url:'https://www.ox.ac.uk/admissions/graduate/fees-and-funding'},
 {id:'eth',n:'منحة التميز من ETH زيورخ',org:'ETH Excellence Scholarship (ESOP)',c:'سويسرا',r:'europe',lv:['m'],full:1,mo:[11,12],win:'نوفمبر – منتصف ديسمبر',exp:0,eng:'req',fields:['stem'],note:'رسوم ومعيشة لطلاب الماجستير المتفوقين، وتشترط أن تكون من أوائل دفعتك في البكالوريوس.',url:'https://ethz.ch/en/studies/financial.html'},
 {id:'helmut',n:'منح هيلموت شميت للسياسات العامة',org:'DAAD Helmut-Schmidt-Programme',c:'ألمانيا',r:'europe',lv:['m'],full:1,mo:[6,7],win:'يونيو – يوليو',exp:0,eng:'req',fields:['social','business'],note:'ماجستير في السياسات العامة والحوكمة الرشيدة في جامعات ألمانية، لخريجي الدول النامية.',url:'https://www.daad.de/en/'},
@@ -1388,7 +1390,7 @@ const S=[
 {id:'akf',n:'منحة مؤسسة الآغا خان الدولية',org:'Aga Khan Foundation ISP',c:'عدة دول',r:'multi',lv:['m','d'],full:0,mo:[1,2,3],win:'يناير – مارس',exp:0,eng:'req',only:['EG','SY'],onlyTxt:'لمواطني مصر وسوريا من الدول العربية',note:'نصفها منحة ونصفها قرض حسن للدراسات العليا، لمن لا يملكون مصدر تمويل آخر.',url:'https://the.akdn'},
 {id:'hkpfs',n:'زمالة هونغ كونغ للدكتوراه',org:'Hong Kong PhD Fellowship Scheme',c:'هونغ كونغ',r:'asia',lv:['d'],full:1,mo:[9,10,11],win:'سبتمبر – أول ديسمبر',exp:0,eng:'req',note:'راتب شهري مرتفع وبدل سفر للمؤتمرات لطلاب الدكتوراه في جامعات هونغ كونغ.',url:'https://cerg1.ugc.edu.hk/hkpfs/'},
 {id:'singa',n:'منحة سنغافورة الدولية للدراسات العليا',org:'SINGA',c:'سنغافورة',r:'asia',lv:['d'],full:1,mo:null,win:'دورتان في السنة',exp:0,eng:'req',fields:['stem','health'],note:'دكتوراه في العلوم والهندسة والطب الحيوي مع رسوم كاملة وراتب شهري.',url:'https://www.a-star.edu.sg'},
-{id:'mbzuai',n:'منح جامعة محمد بن زايد للذكاء الاصطناعي',org:'MBZUAI',c:'الإمارات',r:'arab',lv:['m','d'],full:1,mo:[10,11,12],win:'الخريف وبداية الشتاء',exp:0,eng:'req',fields:['stem'],note:'كل طالب مقبول يحصل على منحة كاملة وراتب وسكن. لتخصصات الذكاء الاصطناعي وعلوم الحاسوب.',url:'https://mbzuai.ac.ae'},
+{id:'mbzuai',n:'منح جامعة محمد بن زايد للذكاء الاصطناعي',org:'MBZUAI',c:'الإمارات',r:'arab',lv:['m','d'],full:1,mo:[9, 10, 11, 12],win:'سبتمبر – 15 ديسمبر 2026 (الأحياء الحاسوبية حتى 22 يناير 2027)',exp:0,eng:'req',fields:['stem'],note:'كل طالب مقبول يحصل على منحة كاملة وراتب وسكن. لتخصصات الذكاء الاصطناعي وعلوم الحاسوب.',url:'https://mbzuai.ac.ae',d:'ماجستير ودكتوراه في الذكاء الاصطناعي في أبوظبي، ممولة بالكامل مع راتب شهري وسكن. آخر موعد لدفعة خريف 2027 هو 15 ديسمبر 2026 الساعة 5 مساءً بتوقيت الخليج، وبرنامج الأحياء الحاسوبية حتى 22 يناير 2027، والقرارات قبل 31 مارس 2027.',v:'ديسمبر 2026'},
 {id:'kfupm',n:'منح جامعة الملك فهد للبترول والمعادن',org:'KFUPM Graduate Scholarships',c:'السعودية',r:'arab',lv:['m','d'],full:1,mo:null,win:'دورتان في السنة',exp:0,eng:'req',fields:['stem','business'],note:'دراسات عليا في الهندسة والعلوم والإدارة مع راتب شهري وسكن.',url:'https://www.kfupm.edu.sa'},
 {id:'uaeu',n:'منح جامعة الإمارات للدراسات العليا',org:'UAEU Graduate Scholarships',c:'الإمارات',r:'arab',lv:['m','d'],full:1,mo:null,win:'قبل فصلَي الخريف والربيع',exp:0,eng:'req',note:'منح بحثية للماجستير والدكتوراه في جامعة الإمارات العربية المتحدة بمدينة العين.',url:'https://www.uaeu.ac.ae'}
 ];
@@ -1509,7 +1511,7 @@ X('czech','منح الحكومة التشيكية للدول النامية','Cz
 X('nawa','منح الوكالة البولندية NAWA','NAWA Scholarships','بولندا','europe','m',1,[3,4],'مارس – أبريل','ماجستير في جامعات بولندا لمواطني دول نامية محددة.','https://nawa.gov.pl/'),
 X('serbia','منح «العالم في صربيا»','World in Serbia Scholarships','صربيا','europe','bmd',1,[3,4],'مارس – أبريل','دراسة وسكن وراتب لمواطني دول محددة، منها دول عربية وأفريقية.','https://www.mfa.gov.rs/'),
 X('slovakia','منح الحكومة السلوفاكية','Slovak Government Scholarships','سلوفاكيا','europe','bmd',1,null,V,'منح حكومية للدراسة في سلوفاكيا لدول محددة.','https://www.saia.sk/'),
-X('russia','منح الحكومة الروسية','Russian Government Scholarships','روسيا','europe','bmd',1,[9,10,11,12,1,2],'سبتمبر – فبراير','دراسة مجانية مع سنة تحضيرية للغة الروسية، ضمن حصص لكل بلد.','https://education-in-russia.com/',{eng:'no'}),
+X('russia','منح الحكومة الروسية','Russian Government Scholarships','روسيا','europe','bmd',1,[9, 10, 11, 12, 1],'سبتمبر – 15 يناير غالباً','دراسة مجانية مع سنة تحضيرية للغة الروسية، ضمن حصص لكل بلد.','https://education-in-russia.com/',{eng:'no',d:'حصة الحكومة الروسية للدراسة المجانية في الجامعات الروسية، مع سنة تحضيرية للغة الروسية لمن يحتاجها. التقديم أونلاين على بوابة education-in-russia، وآخر موعد للدول غير الأعضاء في رابطة الدول المستقلة يكون غالباً 15 يناير، وتختلف مواعيد بعض السفارات.',v:'ديسمبر 2026'}),
 X('msca','وظائف دكتوراه ماري كوري','Marie Skłodowska-Curie Doctoral Networks','الاتحاد الأوروبي','europe','d',1,null,'تُنشر الوظائف طوال السنة','وظائف دكتوراه ممولة بالكامل في أوروبا ضمن شبكات بحثية، لكل الجنسيات.','https://marie-sklodowska-curie-actions.ec.europa.eu/'),
 X('erasmusplus','تبادل إيراسموس بلس','Erasmus+ International Credit Mobility','الاتحاد الأوروبي','europe','bmd',1,null,'عبر جامعتك','فصل أو سنة تبادل في جامعة أوروبية شريكة لجامعتك، مع راتب شهري وتذكرة.','https://erasmus-plus.ec.europa.eu/'),
 X('lacaixa','منح لاكايشا للدكتوراه','"la Caixa" INPhINIT Doctoral Fellowships','إسبانيا والبرتغال','europe','d',1,[10,11,12,1],'أكتوبر – يناير','دكتوراه ممولة بالكامل في مراكز بحث بإسبانيا والبرتغال، لكل الجنسيات.','https://lacaixafoundation.org/',{fields:['stem','health']}),
@@ -1580,7 +1582,7 @@ X('canterbury','منح جامعة كانتربري الدولية','University o
 /* آسيا */
 X('brunei','منحة حكومة بروناي','Brunei Darussalam Government Scholarship','بروناي','asia','bm',1,[12,1,2],'منتصف ديسمبر – منتصف فبراير غالباً','رسوم وسكن وراتب وتذكرة للطلاب الدوليين من كل الجنسيات، لمن يدرس في بروناي لأول مرة. لغة الدراسة الإنجليزية أو الملايو أو العربية، ولا تذكر الإعلانات المعروفة درجة آيلتس محددة. التقديم عبر سفارة بروناي أو وزارة خارجيتها.','https://www.mfa.gov.bn/'),
 X('mis','منحة ماليزيا الدولية','Malaysia International Scholarship (MIS)','ماليزيا','asia','md',1,[3,4,5],'الربيع غالباً','منحة حكومية كاملة للماجستير والدكتوراه في الجامعات الماليزية. دليل المنحة الرسمي يقبل رسالة من جامعتك السابقة تثبت أن الدراسة كانت بالإنجليزية بدل IELTS أو TOEFL.','https://biasiswa.mohe.gov.my/INTER/index.php',{eng:'no'}),
-X('knb','منحة إندونيسيا للدول النامية KNB','KNB Scholarship','إندونيسيا','asia','md',1,[1,2,3],'يناير – مارس','رسوم ومعيشة وتذكرة مع سنة لغة إندونيسية، لطلاب الدول النامية.','https://knb.kemdiktisaintek.go.id/',{eng:'no'}),
+X('knb','منحة إندونيسيا للدول النامية KNB','KNB Scholarship','إندونيسيا','asia','md',1,[2, 3],'فبراير – مارس (دورة 2026 كانت 2 فبراير – 31 مارس)','رسوم ومعيشة وتذكرة مع سنة لغة إندونيسية، لطلاب الدول النامية.','https://knb.kemdiktisaintek.go.id/',{eng:'no',d:'منحة الحكومة الإندونيسية لطلاب الدول النامية للماجستير والدكتوراه، تشمل الرسوم والمعيشة والتذكرة وسنة لغة إندونيسية. في الدورة الماضية كان التسجيل من 2 فبراير إلى 31 مارس، والمتوقع نفس الفترة في 2027.',v:'ديسمبر 2026'}),
 X('taiwanmofa','منحة تايوان الحكومية','Taiwan Scholarship (MOFA)','تايوان','asia','bmd',1,[2,3],'فبراير – مارس عبر مكتب تايوان','رسوم وراتب شهري لمواطني الدول المؤهلة.','https://www.studyintaiwan.org/'),
 X('icdf','منح ICDF التايوانية','Taiwan ICDF Scholarship','تايوان','asia','bmd',1,[2,3],'فبراير – مارس','منح كاملة لبرامج بالإنجليزية لمواطني الدول الشريكة.','https://www.icdf.org.tw/'),
 X('ait','منح المعهد الآسيوي للتكنولوجيا','AIT Scholarships','تايلاند','asia','md',0,null,'على مدار السنة غالباً','منح كاملة وجزئية في الهندسة والبيئة والإدارة قرب بانكوك. الدراسة بالإنجليزية، وتقبل غالباً إثبات الدراسة السابقة بالإنجليزية بدل الآيلتس، فتأكد من شروط برنامجك.','https://www.ait.ac.th/',{fields:['stem','business']}),
@@ -1691,9 +1693,9 @@ X('greatwall','منحة السور العظيم (اليونسكو)','Great Wall 
 X('huayu','منحة هوايو لتعلم الصينية في تايوان','Huayu Enrichment Scholarship','تايوان','asia','b',1,[2,3],'فبراير – مارس','دراسة اللغة الصينية من شهرين إلى سنة في جامعات تايوان مع راتب شهري. لا تحتاج أي شهادة لغة.','https://taiwanscholarship.moe.gov.tw',{eng:'no'}),
 X('yoneyama','منحة روتاري يونياما','Rotary Yoneyama Memorial Scholarship','اليابان','asia','bmd',0,[9,10],'سبتمبر – أكتوبر','راتب شهري للطلاب الدوليين المسجلين في جامعات يابانية، الترشيح عبر الجامعة. لا تشترط IELTS.','https://www.rotary-yoneyama.or.jp',{eng:'no'}),
 X('indsat','منح «ادرس في الهند» Ind-SAT','Study in India Ind-SAT Scholarships','الهند','asia','bm',1,[2,3,4,5],'فبراير – مايو','إعفاء كامل أو جزئي من الرسوم حسب نتيجة اختبار Ind-SAT المجاني. لا تحتاج IELTS.','https://www.studyinindia.gov.in',{eng:'no'}),
-X('darmasiswa','منحة دارماسيسوا الإندونيسية','Darmasiswa Scholarship','إندونيسيا','asia','b',1,[12,1,2],'ديسمبر – فبراير','سنة لدراسة اللغة الإندونيسية والفنون والثقافة مع راتب شهري. لا تحتاج شهادة لغة.','https://darmasiswa.kemdikbud.go.id',{eng:'no'}),
+X('darmasiswa','منحة دارماسيسوا الإندونيسية','Darmasiswa Scholarship','إندونيسيا','asia','b',1,[5, 6],'مايو – يونيو (دورة 2026/2027 كانت 15 مايو – 15 يونيو)','سنة لدراسة اللغة الإندونيسية والفنون والثقافة مع راتب شهري. لا تحتاج شهادة لغة.','https://darmasiswa.kemdikbud.go.id',{eng:'no',d:'برنامج لمدة سنة لتعلم اللغة الإندونيسية والفنون والثقافة في جامعات إندونيسية، مع راتب شهري، ولا يشترط شهادة لغة. التقديم عبر بوابة دارماسيسوا الرسمية، وكان آخر موعد في الدورة الماضية 15 يونيو، فتابع البوابة من أبريل 2027.',v:'ديسمبر 2026'}),
 X('tdv','منح وقف الديانة التركي للعلوم الإسلامية','TDV International Theology Programme','تركيا','europe','bmd',1,null,'يُعلن سنوياً','منح كاملة لدراسة العلوم الإسلامية في جامعات تركية، مع سنة لغة تركية تحضيرية. التدريس بالعربية والتركية.','https://www.tdv.org',{eng:'no'}),
-X('opendoors','أولمبياد الأبواب المفتوحة الروسي','Open Doors Russian Scholarship Project','روسيا','europe','md',1,[10,11,12,1],'أكتوبر – يناير','مسابقة أونلاين بالإنجليزية، والفائزون يدرسون الماجستير أو الدكتوراه مجاناً في جامعات روسية. لا تحتاج IELTS.','https://od.globaluni.ru',{eng:'no'}),
+X('opendoors','أولمبياد الأبواب المفتوحة الروسي','Open Doors Russian Scholarship Project','روسيا','europe','md',1,[8, 9, 10],'أغسطس – 1 نوفمبر (أُغلقت دورة 2026/2027)','مسابقة أونلاين بالإنجليزية، والفائزون يدرسون الماجستير أو الدكتوراه مجاناً في جامعات روسية. لا تحتاج IELTS.','https://od.globaluni.ru',{eng:'no',d:'المرحلة الأولى (ملف إنجازاتك) تُرفع أونلاين بين 20 أغسطس و1 نوفمبر، ثم اختبار أونلاين في تخصصك، ثم مقابلة مع المشرف لطلاب الدكتوراه. الفائزون يدخلون الجامعات الروسية ضمن حصة الحكومة بدون رسوم. التسجيل لدورة 2026/2027 أُغلق في 1 نوفمبر 2026، والدورة القادمة يُتوقع أن تفتح في أغسطس 2027.',v:'ديسمبر 2026'}),
 X('kfu','منح جامعة الملك فيصل','King Faisal University Scholarships','السعودية','arab','bmd',1,null,'عبر منصة ادرس في السعودية','تمنحها الجامعة للطلاب الدوليين عبر منصة «ادرس في السعودية»: رسوم وسكن ومكافأة شهرية وتذكرة سفر. الدراسة بالعربية في أغلب التخصصات.','https://www.kfu.edu.sa',{eng:'no'}),
 X('kku','منح جامعة الملك خالد','King Khalid University Scholarships','السعودية','arab','bmd',1,null,'عبر منصة ادرس في السعودية','تمنحها الجامعة للطلاب الدوليين عبر منصة «ادرس في السعودية»: رسوم وسكن ومكافأة شهرية وتذكرة سفر. الدراسة بالعربية في أغلب التخصصات.','https://www.kku.edu.sa',{eng:'no'}),
 X('taibah','منح جامعة طيبة','Taibah University Scholarships','السعودية','arab','bmd',1,null,'عبر منصة ادرس في السعودية','تمنحها الجامعة للطلاب الدوليين عبر منصة «ادرس في السعودية»: رسوم وسكن ومكافأة شهرية وتذكرة سفر. الدراسة بالعربية في أغلب التخصصات.','https://www.taibahu.edu.sa',{eng:'no'}),
@@ -2270,7 +2272,7 @@ function renderDetail(s){
     <h1 id="dTitle" tabindex="-1">${s.n}</h1><div class="org">${s.org}</div></div></header>
   <div class="wrap d-body">
     <div class="d-main">
-      <section class="d-card glass"><h2>عن المنحة</h2><p>${s.note}</p><div class="tags" style="margin-top:14px">${tags(s)}</div></section>
+      <section class="d-card glass"><h2>عن المنحة</h2><p>${s.note}</p>${s.d?`<p class="d-more">${s.d}</p>`:''}${s.v?`<p class="d-ver">✔ تحققنا من الموعد من المصدر الرسمي: ${s.v}</p>`:''}<div class="tags" style="margin-top:14px">${tags(s)}</div></section>
       <section class="d-card glass"><h2>معلومات سريعة</h2><div class="facts">${fmtFacts(s).map(([k,v])=>`<div><span>${k}</span><b>${v}</b></div>`).join('')}</div>
         <div style="margin-top:16px">${strip(s)}<div class="season-txt"><span>أشهر التقديم المعتادة، والإطار الذهبي هو الشهر الحالي</span><b>${s.win}</b></div></div></section>
       <section class="d-card glass"><h2>شروط الأهلية</h2><ul class="ticks">${reqs(s).map(x=>`<li>${x}</li>`).join('')}</ul></section>
@@ -2492,6 +2494,87 @@ b:`<p class="lead">أغلب المنح والجامعات تطلب إثبات م
 <ol class="a-steps"><li><b>اختبر مستواك أولاً</b><span>بنموذج رسمي مجاني لتعرف أين تقف.</span></li><li><b>ركّز على أضعف مهارة</b><span>غالباً الكتابة أو المحادثة.</span></li><li><b>تدرّب بتوقيت حقيقي</b><span>إدارة الوقت نصف النجاح في الاختبار.</span></li><li><b>احجز قبل الموعد بشهرين</b><span>لتترك وقتاً لإعادة الاختبار إن احتجت.</span></li></ol>`,
 src:[['IELTS الرسمي','https://ielts.org'],['TOEFL iBT من ETS','https://www.ets.org/toefl.html'],['Duolingo English Test','https://englishtest.duolingo.com']],
 cta:['#scholarships','منح لا تشترط شهادة لغة']},
+{id:'noielts',cat:'اللغة والاختبارات',t:'منح بدون آيلتس 2027: القائمة الكاملة للطلاب العرب',ex:'منح ممولة لا تشترط IELTS أو TOEFL: متى تفتح، وما البديل الذي تقبله كل منحة، وكيف تجهّز ملفك.',img:'shanghai.jpg',min:7,
+b:`<p class="lead">الآيلتس ليس شرطاً في كل المنح. منح كثيرة ممولة بالكامل تقبل بدائل أسهل، وأهمها خطاب «لغة الدراسة» من جامعتك أو سنة لغة ضمن المنحة.</p>
+<h2>ما البدائل المقبولة بدل الآيلتس؟</h2>
+<ul>
+<li><b>خطاب لغة الدراسة (MOI):</b> رسالة من جامعتك تثبت أن دراستك كانت بالإنجليزية. تقبلها أغلب الجامعات الصينية ومنحة ماليزيا الدولية ومعهد أوكيناوا الياباني.</li>
+<li><b>سنة لغة ضمن المنحة:</b> تدرس لغة البلد سنة كاملة قبل التخصص، كما في منح تركيا وكوريا وروسيا.</li>
+<li><b>الدراسة بالعربية:</b> مثل معهد الدوحة والجامعات السعودية والمنح المصرية.</li>
+<li><b>اختبار خاص بالجامعة أو مقابلة:</b> بعض الجامعات تقيّم لغتك بنفسها.</li>
+</ul>
+<h2>أشهر المنح بدون آيلتس ومواعيدها</h2>
+<div class="a-table"><table><thead><tr><th>المنحة</th><th>البديل</th><th>التقديم عادةً</th></tr></thead><tbody>
+<tr><td><a href="https://bosalaminah.pages.dev/s/csc">منحة الحكومة الصينية CSC</a></td><td>خطاب MOI أو سنة لغة صينية</td><td>ديسمبر – أبريل</td></tr>
+<tr><td><a href="https://bosalaminah.pages.dev/s/silkroad">منحة طريق الحرير</a></td><td>خطاب MOI</td><td>يناير – أبريل</td></tr>
+<tr><td><a href="https://bosalaminah.pages.dev/s/turkiye">منح تركيا</a></td><td>سنة لغة تركية</td><td>10 يناير – 20 فبراير</td></tr>
+<tr><td><a href="https://bosalaminah.pages.dev/s/hungary">ستايبنديوم هنغاريكوم</a></td><td>حسب الجامعة، وكثير منها يقبل MOI</td><td>نوفمبر – 15 يناير</td></tr>
+<tr><td><a href="https://bosalaminah.pages.dev/s/russia">منح الحكومة الروسية</a></td><td>سنة لغة روسية</td><td>سبتمبر – 15 يناير</td></tr>
+<tr><td><a href="https://bosalaminah.pages.dev/s/gks">منحة كوريا GKS</a></td><td>سنة لغة كورية، والآيلتس يضيف نقاطاً فقط</td><td>عليا: فبراير – مارس</td></tr>
+<tr><td><a href="https://bosalaminah.pages.dev/s/mis">منحة ماليزيا الدولية MIS</a></td><td>خطاب MOI (رسمياً)</td><td>الربيع</td></tr>
+<tr><td><a href="https://bosalaminah.pages.dev/s/mext">منحة الحكومة اليابانية MEXT</a></td><td>سنة لغة يابانية</td><td>أبريل – مايو عبر السفارة</td></tr>
+<tr><td><a href="https://bosalaminah.pages.dev/s/doha">معهد الدوحة</a></td><td>الدراسة بالعربية</td><td>أكتوبر – يناير</td></tr>
+<tr><td><a href="https://bosalaminah.pages.dev/s/saudi">منح «ادرس في السعودية»</a></td><td>الدراسة بالعربية غالباً</td><td>حسب الجامعة</td></tr>
+</tbody></table></div>
+<h2>كيف تجهّز ملفك؟</h2>
+<ol>
+<li>اطلب <a href="#a-moi">خطاب MOI</a> من جامعتك مبكراً، فبعض الجامعات تأخذ أسابيع لإصداره.</li>
+<li>جهّز كشف الدرجات والشهادة مترجمين ومصدّقين.</li>
+<li>اكتب خطة دراسية واضحة واطلب رسالتي توصية.</li>
+<li>قدّم على أكثر من منحة وأكثر من جامعة في نفس الموسم.</li>
+</ol>
+<p>انتبه: إعفاء المنحة من الآيلتس لا يعني دائماً إعفاء الجامعة. راجع شرط اللغة في صفحة برنامجك قبل التقديم.</p>`,
+src:[['بوابة منحة الحكومة الصينية','https://www.campuschina.org'],['منح تركيا','https://www.turkiyeburslari.gov.tr'],['منحة ماليزيا الدولية','https://biasiswa.mohe.gov.my/INTER/index.php']],
+cta:['#scholarships','كل المنح بدون شهادة لغة']},
+{id:'moi',cat:'اللغة والاختبارات',t:'خطاب MOI: كيف تطلبه من جامعتك وتستخدمه بدل الآيلتس',ex:'ما هو خطاب لغة الدراسة، وماذا يجب أن يتضمن، وكيف تطلبه من جامعتك، وأي منح وجامعات تقبله.',img:'art-library.jpg',min:5,
+b:`<p class="lead">خطاب MOI (Medium of Instruction) ورقة رسمية من جامعتك تقول إن دراستك كانت باللغة الإنجليزية. هذه الورقة قد توفر عليك تكلفة الآيلتس ووقته بالكامل.</p>
+<h2>متى ينفعك خطاب MOI؟</h2>
+<p>إذا كانت كل مقررات تخصصك أو أغلبها بالإنجليزية، وهذا شائع في الهندسة والطب والصيدلة والعلوم وعلوم الحاسوب في كثير من الجامعات العربية.</p>
+<h2>ماذا يجب أن يتضمن الخطاب؟</h2>
+<ul>
+<li>اسمك الكامل كما في الجواز، ورقمك الجامعي.</li>
+<li>اسم الشهادة والتخصص وسنوات الدراسة.</li>
+<li>جملة صريحة بأن لغة التدريس والامتحانات كانت الإنجليزية.</li>
+<li>ختم الجامعة وتوقيع المسؤول (المسجل أو العميد) وتاريخ الإصدار، وعلى ورق الجامعة الرسمي.</li>
+</ul>
+<p>صيغة مختصرة شائعة بالإنجليزية:</p>
+<p dir="ltr" style="text-align:left"><i>This is to certify that [Full Name] completed the Bachelor of [Program] at [University] (20XX–20XX), and that the medium of instruction and examination for the entire program was English.</i></p>
+<h2>كيف تطلبه؟</h2>
+<ol>
+<li>راجع شعبة التسجيل أو شؤون الطلبة في كليتك، واسأل عن «تأييد لغة الدراسة».</li>
+<li>قدّم طلباً مكتوباً واذكر الجهة التي ستقدّمه لها.</li>
+<li>اطلب أكثر من نسخة أصلية، واحتفظ بنسخة ممسوحة بجودة عالية.</li>
+</ol>
+<h2>من يقبله؟</h2>
+<p>منها: <a href="https://bosalaminah.pages.dev/s/csc">منحة الحكومة الصينية</a>، <a href="https://bosalaminah.pages.dev/s/silkroad">منحة طريق الحرير</a>، <a href="https://bosalaminah.pages.dev/s/mis">منحة ماليزيا الدولية</a>، <a href="https://bosalaminah.pages.dev/s/oistphd">معهد أوكيناوا الياباني</a>، <a href="https://bosalaminah.pages.dev/s/kmuttpisp">جامعة KMUTT التايلاندية</a>، وكثير من جامعات هنغاريا وأوروبا الشرقية. القبول يختلف من جامعة لأخرى، فتأكد من صفحة برنامجك.</p>
+<p>اقرأ أيضاً: <a href="#a-noielts">منح بدون آيلتس 2027</a>.</p>`,
+src:[['دليل منحة ماليزيا الدولية (يقبل خطاب لغة الدراسة)','https://biasiswa.mohe.gov.my/INTER/doc/MIS/Guidelines%20MIS%202026.pdf'],['أسئلة القبول في معهد أوكيناوا','https://admissions.oist.jp/node/19']],
+cta:['#scholarships','منح تقبل خطاب MOI']},
+{id:'iraq',cat:'منح حسب البلد',t:'منح للطلاب العراقيين 2027: عن طريق الوزارة وبدونها',ex:'البعثات الحكومية العراقية والمنح التي تُعلن عبر وزارة التعليم العالي، والمنح التي يقدّم عليها العراقي مباشرة.',img:'istanbul.jpg',min:6,
+b:`<p class="lead">أمام الطالب العراقي طريقان: منح وبعثات تمر عبر وزارة التعليم العالي ودائرة البعثات، ومنح يقدّم عليها بنفسه مباشرة.</p>
+<h2>منح وبعثات عبر الجهات العراقية</h2>
+<ul>
+<li><a href="https://bosalaminah.pages.dev/s/hced">اللجنة العليا لتطوير التعليم</a>: بعثات ماجستير ودكتوراه وتدريب طبي خارج العراق. وجبة 2026 وفّرت 1000 بعثة.</li>
+<li><a href="https://bosalaminah.pages.dev/s/iraqmohe">بعثات وزارة التعليم العالي</a>: حسب الخطة السنوية للوزارة.</li>
+<li><a href="https://bosalaminah.pages.dev/s/iqegypt">المنح المصرية للعراقيين</a>: للدراسات الأولية والعليا لغير الموظفين، بالعربية.</li>
+<li><a href="https://bosalaminah.pages.dev/s/iqkings">ماجستير KINGS في كوريا</a> و<a href="https://bosalaminah.pages.dev/s/iqtsukuba">ماجستير تسوكوبا في اليابان</a>: لغير الموظفين.</li>
+<li><a href="https://bosalaminah.pages.dev/s/hungary">ستايبنديوم هنغاريكوم</a>: تقدّم أونلاين ثم تحتاج ترشيح الوزارة.</li>
+</ul>
+<h2>منح تقدّم عليها مباشرة</h2>
+<ul>
+<li><a href="https://bosalaminah.pages.dev/s/iqfulbright">فولبرايت للعراقيين</a>: ماجستير في أمريكا ممول بالكامل.</li>
+<li><a href="https://bosalaminah.pages.dev/s/csc">منحة الحكومة الصينية</a> و<a href="https://bosalaminah.pages.dev/s/silkroad">طريق الحرير</a>: تقبل خطاب MOI بدل الآيلتس.</li>
+<li><a href="https://bosalaminah.pages.dev/s/turkiye">منح تركيا</a>: من 10 يناير إلى 20 فبراير غالباً.</li>
+<li><a href="https://bosalaminah.pages.dev/s/russia">منح الحكومة الروسية</a> و<a href="https://bosalaminah.pages.dev/s/gks">منحة كوريا GKS</a> و<a href="https://bosalaminah.pages.dev/s/chevening">تشيفننغ</a>.</li>
+</ul>
+<h2>نصائح للعراقيين</h2>
+<ol>
+<li>تابع قناة دائرة البعثات والعلاقات الثقافية وموقع الوزارة، فمواعيد منح الوزارة قصيرة.</li>
+<li>كثير من منح الوزارة لغير الموظفين فقط، فاقرأ الشروط أولاً.</li>
+<li>اطلب <a href="#a-moi">خطاب لغة الدراسة MOI</a> إذا درست بالإنجليزية.</li>
+</ol>`,
+src:[['وزارة التعليم العالي والبحث العلمي','https://mohesr.gov.iq/'],['اللجنة العليا لتطوير التعليم','https://hced.ur.gov.iq/'],['قناة دائرة البعثات والعلاقات الثقافية','https://t.me/s/MCRelations1']],
+cta:['#scholarships','كل المنح المتاحة للعراقيين']},
 {id:'workstudy',cat:'العمل في الخارج',t:'العمل أثناء الدراسة: كم ساعة يُسمح لك في كل بلد',ex:'قواعد العمل للطلاب الدوليين في ألمانيا وبريطانيا وكندا وأستراليا وأمريكا وفرنسا، وكيف تجد عملاً جزئياً.',img:AIMG['Barista'],min:6,
 b:`<p class="lead">العمل الجزئي يساعدك على تغطية جزء من المعيشة واكتساب خبرة، لكن لكل بلد حدود صارمة لساعات العمل، ومخالفتها قد تُلغي إقامتك.</p>
 <div class="a-table"><table><thead><tr><th>البلد</th><th>أثناء الدراسة</th><th>في العطل</th></tr></thead><tbody>
