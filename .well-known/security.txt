@@ -1,4 +1,4 @@
 Contact: https://t.me/bosalehalmenh
-Expires: 2027-12-11T06:26:58.321Z
+Expires: 2027-12-11T06:32:42.392Z
 Preferred-Languages: ar, en
 Canonical: https://bosalaminah.pages.dev/.well-known/security.txt
