@@ -834,6 +834,21 @@ footer.ft .wrap{padding-block:0;display:block}
 .ft-top:hover{border-color:#F2CF66;color:#F2CF66}
 @media (max-width:900px){.ft-main .wrap{grid-template-columns:1fr 1fr}.ft-brand{grid-column:1/-1}}
 @media (max-width:520px){.ft-main .wrap{grid-template-columns:1fr}.ft-cta .wrap{flex-direction:column;align-items:flex-start}}
+/* phones: the whole menu is visible, wrapped under the logo; only the menu stays stuck on scroll */
+@media (max-width:700px){
+  .top{top:-56px}
+  .top .wrap{flex-wrap:wrap;row-gap:8px;padding-block:8px 9px;padding-inline:10px}
+  .top .logo{order:1}
+  .top .acct{order:2;margin-inline-start:auto}
+  .top nav{order:3;flex:0 0 100%;overflow:visible;mask-image:none;-webkit-mask-image:none}
+  .mnav{width:100%;margin:0;flex-wrap:wrap;justify-content:center;gap:4px}
+  .mnav>li{flex:1 1 auto;display:flex}
+  .top .mi{flex:1;justify-content:center;padding:5px 6px;font-size:.76rem;gap:3px;border-radius:8px;background:rgba(255,255,255,.13);min-height:30px}
+  .hero h1{line-height:1.5}
+  .hero h1 span{line-height:1.65}
+  html{scroll-padding-top:104px}
+}
+
 </style>
 </head>
 <body>
